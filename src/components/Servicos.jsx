@@ -2,7 +2,7 @@ const servicos = [
   {
     numero: "01",
     nome: "Landing Page",
-    texto: "Uma página focada em uma oferta só, feita pra anúncio e pra captar cliente no WhatsApp sem distrair a pessoa.",
+    texto: "Uma página focada em uma oferta só, feita pra anúncio e pra captar cliente no zap sem distrair a pessoa.",
     para: "Barbearia, clínica, advogado, prestador de serviço",
   },
   {
@@ -26,7 +26,7 @@ const servicos = [
   {
     numero: "05",
     nome: "Sistema Web",
-    texto: "Dashboard, cadastro, busca, relatório e banco de dados. Quando planilha e WhatsApp já não dão conta da operação.",
+    texto: "Dashboard, cadastro, busca, relatório e banco de dados. Quando planilha e zap já não dão conta da operação.",
     para: "Imobiliária, clínica, controle de clientes e pedidos",
   },
   {
@@ -43,7 +43,7 @@ const Servicos = () => {
       <div className="absolute -top-40 -right-40 w-96 h-96 bg-orange-500/10 rounded-full blur-3xl pointer-events-none" />
 
       <div className="relative max-w-6xl mx-auto">
-        <div className="max-w-3xl">
+        <div className="text-center max-w-3xl mx-auto">
           <h2 className="text-4xl md:text-5xl font-extrabold leading-tight">
             O que eu posso construir{" "}
             <span className="text-violet-400">pra você</span>
